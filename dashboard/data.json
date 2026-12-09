@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-06T09:53:39.869Z",
-  "updatedAtCN": "2026/12/6 17:53:39",
-  "phase1At": "2026-12-05T09:55:58.586Z",
+  "updatedAt": "2026-12-09T13:53:10.633Z",
+  "updatedAtCN": "2026/12/9 21:53:10",
+  "phase1At": "2026-12-09T13:53:10.653Z",
   "phase2At": "2026-12-06T09:53:39.895Z",
   "sites": [
     {
@@ -13,53 +13,50 @@
         "15962976787"
       ],
       "checks": {
+        "dns": {
+          "status": "ok",
+          "addresses": [
+            "8.48.85.144"
+          ],
+          "error": null,
+          "via": "system"
+        },
+        "ssl": {
+          "status": "ok",
+          "daysLeft": 60,
+          "issuer": "WoTrus CA Limited",
+          "subject": "www.holdwell.net",
+          "validFrom": "Jan  7 00:00:00 2026 GMT",
+          "validTo": "Feb  7 23:59:59 2027 GMT",
+          "error": null,
+          "elapsedMs": 691
+        },
+        "ports": [
+          {
+            "port": 80,
+            "status": "ok",
+            "elapsedMs": 769,
+            "error": null
+          },
+          {
+            "port": 443,
+            "status": "ok",
+            "elapsedMs": 296,
+            "error": null
+          }
+        ],
         "http": {
           "status": "ok",
           "statusCode": 200,
-          "elapsedMs": 1367,
+          "elapsedMs": 1062,
           "error": null,
           "details": {
             "server": "Tengine",
             "contentType": "text/html; charset=UTF-8",
             "location": null
           },
-          "redirect": null,
-          "_fromPrevious": false
+          "redirect": null
         },
-        "ssl": {
-          "status": "ok",
-          "daysLeft": 64,
-          "issuer": "WoTrus CA Limited",
-          "subject": "www.holdwell.net",
-          "validFrom": "Jan  7 00:00:00 2026 GMT",
-          "validTo": "Feb  7 23:59:59 2027 GMT",
-          "error": null,
-          "elapsedMs": 529,
-          "_fromPrevious": false
-        },
-        "dns": {
-          "status": "ok",
-          "addresses": [
-            "8.38.121.141"
-          ],
-          "error": null,
-          "via": "system",
-          "_fromPrevious": false
-        },
-        "ports": [
-          {
-            "port": 80,
-            "status": "ok",
-            "elapsedMs": 587,
-            "error": null
-          },
-          {
-            "port": 443,
-            "status": "ok",
-            "elapsedMs": 284,
-            "error": null
-          }
-        ],
         "security": {
           "status": "warn",
           "issues": [
@@ -67,8 +64,7 @@
             "缺少 CSP"
           ],
           "error": null,
-          "note": "缺少 HSTS, 缺少 CSP",
-          "_fromPrevious": false
+          "note": "缺少 HSTS, 缺少 CSP"
         },
         "pagespeed_mobile": {
           "status": "ok",
@@ -86,7 +82,8 @@
           },
           "error": null,
           "attempts": 1,
-          "elapsedMs": 21736
+          "elapsedMs": 21736,
+          "_fromPrevious": true
         },
         "pagespeed_desktop": {
           "status": "ok",
@@ -104,19 +101,22 @@
           },
           "error": null,
           "attempts": 1,
-          "elapsedMs": 22718
+          "elapsedMs": 22718,
+          "_fromPrevious": true
+        },
+        "cdn": {
+          "status": "ok",
+          "failedResources": [],
+          "error": null,
+          "_fromPrevious": true
         },
         "mobileAdapt": {
           "status": "fail",
           "issues": [
             "23 个可点击元素过小 (<44px)"
           ],
-          "error": "23 个可点击元素过小 (<44px)"
-        },
-        "cdn": {
-          "status": "ok",
-          "failedResources": [],
-          "error": null
+          "error": "23 个可点击元素过小 (<44px)",
+          "_fromPrevious": true
         }
       },
       "overall": "warn",
@@ -132,53 +132,50 @@
         "15962976787"
       ],
       "checks": {
-        "http": {
-          "status": "ok",
-          "statusCode": 200,
-          "elapsedMs": 1275,
-          "error": null,
-          "details": {
-            "server": null,
-            "contentType": "text/html; charset=utf-8",
-            "location": null
-          },
-          "redirect": null,
-          "_fromPrevious": false
-        },
-        "ssl": {
-          "status": "ok",
-          "daysLeft": 129,
-          "issuer": "SSL Corporation",
-          "subject": "*.holdwellgroup.com",
-          "validFrom": "Sep 28 09:34:19 2026 GMT",
-          "validTo": "Apr 14 09:40:45 2027 GMT",
-          "error": null,
-          "elapsedMs": 1108,
-          "_fromPrevious": false
-        },
         "dns": {
           "status": "ok",
           "addresses": [
             "8.149.139.121"
           ],
           "error": null,
-          "via": "system",
-          "_fromPrevious": false
+          "via": "system"
+        },
+        "ssl": {
+          "status": "ok",
+          "daysLeft": 125,
+          "issuer": "SSL Corporation",
+          "subject": "*.holdwellgroup.com",
+          "validFrom": "Sep 28 09:34:19 2026 GMT",
+          "validTo": "Apr 14 09:40:45 2027 GMT",
+          "error": null,
+          "elapsedMs": 1336
         },
         "ports": [
           {
             "port": 80,
             "status": "ok",
-            "elapsedMs": 862,
+            "elapsedMs": 1111,
             "error": null
           },
           {
             "port": 443,
             "status": "ok",
-            "elapsedMs": 353,
+            "elapsedMs": 233,
             "error": null
           }
         ],
+        "http": {
+          "status": "ok",
+          "statusCode": 200,
+          "elapsedMs": 1368,
+          "error": null,
+          "details": {
+            "server": null,
+            "contentType": "text/html; charset=utf-8",
+            "location": null
+          },
+          "redirect": null
+        },
         "security": {
           "status": "warn",
           "issues": [
@@ -189,8 +186,7 @@
             "缺少 Permissions-Policy"
           ],
           "error": null,
-          "note": "缺少 CSP, 缺少 X-Frame-Options, 缺少 X-Content-Type-Options, 缺少 Referrer-Policy, 缺少 Permissions-Policy",
-          "_fromPrevious": false
+          "note": "缺少 CSP, 缺少 X-Frame-Options, 缺少 X-Content-Type-Options, 缺少 Referrer-Policy, 缺少 Permissions-Policy"
         },
         "pagespeed_mobile": {
           "status": "ok",
@@ -203,7 +199,8 @@
           "cruxData": null,
           "error": null,
           "attempts": 1,
-          "elapsedMs": 31278
+          "elapsedMs": 31278,
+          "_fromPrevious": true
         },
         "pagespeed_desktop": {
           "status": "fail",
@@ -216,17 +213,20 @@
           "cruxData": null,
           "error": "电脑端评分 79，低于阈值 90",
           "attempts": 1,
-          "elapsedMs": 34279
-        },
-        "mobileAdapt": {
-          "status": "ok",
-          "issues": [],
-          "error": null
+          "elapsedMs": 34279,
+          "_fromPrevious": true
         },
         "cdn": {
           "status": "ok",
           "failedResources": [],
-          "error": null
+          "error": null,
+          "_fromPrevious": true
+        },
+        "mobileAdapt": {
+          "status": "ok",
+          "issues": [],
+          "error": null,
+          "_fromPrevious": true
         }
       },
       "overall": "warn",
@@ -241,50 +241,47 @@
         "15962976787"
       ],
       "checks": {
-        "http": {
-          "status": "ok",
-          "statusCode": 200,
-          "elapsedMs": 664,
-          "error": null,
-          "details": {
-            "server": "cloudflare",
-            "contentType": "text/html; charset=utf-8",
-            "location": null
-          },
-          "redirect": null,
-          "_fromPrevious": false
-        },
-        "ssl": {
-          "status": "ok",
-          "daysLeft": 81,
-          "issuer": "Let's Encrypt",
-          "subject": "www.holdwellparts.com",
-          "validFrom": "Nov 26 13:13:30 2026 GMT",
-          "validTo": "Feb 24 13:13:29 2027 GMT",
-          "error": null,
-          "elapsedMs": 538,
-          "_fromPrevious": false
-        },
         "dns": {
           "status": "ok",
           "addresses": [
             "23.227.38.74"
           ],
           "error": null,
-          "via": "system",
-          "_fromPrevious": false
+          "via": "system"
+        },
+        "ssl": {
+          "status": "ok",
+          "daysLeft": 76,
+          "issuer": "Let's Encrypt",
+          "subject": "www.holdwellparts.com",
+          "validFrom": "Nov 26 13:13:30 2026 GMT",
+          "validTo": "Feb 24 13:13:29 2027 GMT",
+          "error": null,
+          "elapsedMs": 406
+        },
+        "http": {
+          "status": "ok",
+          "statusCode": 200,
+          "elapsedMs": 589,
+          "error": null,
+          "details": {
+            "server": "cloudflare",
+            "contentType": "text/html; charset=utf-8",
+            "location": null
+          },
+          "redirect": null
         },
         "ports": [
           {
             "port": 80,
             "status": "ok",
-            "elapsedMs": 517,
+            "elapsedMs": 397,
             "error": null
           },
           {
             "port": 443,
             "status": "ok",
-            "elapsedMs": 7,
+            "elapsedMs": 242,
             "error": null
           }
         ],
@@ -295,8 +292,7 @@
             "缺少 Permissions-Policy"
           ],
           "error": null,
-          "note": "缺少 Referrer-Policy, 缺少 Permissions-Policy",
-          "_fromPrevious": false
+          "note": "缺少 Referrer-Policy, 缺少 Permissions-Policy"
         },
         "pagespeed_mobile": {
           "status": "fail",
@@ -314,7 +310,8 @@
           },
           "error": "手机端评分 64，低于阈值 70",
           "attempts": 1,
-          "elapsedMs": 18428
+          "elapsedMs": 18428,
+          "_fromPrevious": true
         },
         "pagespeed_desktop": {
           "status": "fail",
@@ -332,7 +329,8 @@
           },
           "error": "电脑端评分 66，低于阈值 90",
           "attempts": 1,
-          "elapsedMs": 20479
+          "elapsedMs": 20479,
+          "_fromPrevious": true
         },
         "cdn": {
           "status": "fail",
@@ -361,14 +359,16 @@
             }
           ],
           "error": "4 个资源加载失败",
-          "note": "https://www.holdwellparts.com/cdn/shop/t/8/assets/callforprice_init.js?v=20660, https://www.holdwellparts.com/cdn/shop/t/8/assets/callforprice_init.js?v=20660, https://www.holdwellparts.com/cdn/shop/t/8/assets/callforprice.js?v=20660"
+          "note": "https://www.holdwellparts.com/cdn/shop/t/8/assets/callforprice_init.js?v=20660, https://www.holdwellparts.com/cdn/shop/t/8/assets/callforprice_init.js?v=20660, https://www.holdwellparts.com/cdn/shop/t/8/assets/callforprice.js?v=20660",
+          "_fromPrevious": true
         },
         "mobileAdapt": {
           "status": "fail",
           "issues": [
             "141 个可点击元素过小 (<44px)"
           ],
-          "error": "141 个可点击元素过小 (<44px)"
+          "error": "141 个可点击元素过小 (<44px)",
+          "_fromPrevious": true
         }
       },
       "overall": "warn",
@@ -383,53 +383,50 @@
         "18616749320"
       ],
       "checks": {
-        "http": {
-          "status": "ok",
-          "statusCode": 200,
-          "elapsedMs": 687,
-          "error": null,
-          "details": {
-            "server": "cloudflare",
-            "contentType": "text/html; charset=utf-8",
-            "location": null
-          },
-          "redirect": null,
-          "_fromPrevious": false
-        },
-        "ssl": {
-          "status": "ok",
-          "daysLeft": 78,
-          "issuer": "Let's Encrypt",
-          "subject": "www.eheparts.com",
-          "validFrom": "Nov 24 06:57:55 2026 GMT",
-          "validTo": "Feb 22 06:57:54 2027 GMT",
-          "error": null,
-          "elapsedMs": 534,
-          "_fromPrevious": false
-        },
         "dns": {
           "status": "ok",
           "addresses": [
             "23.227.38.74"
           ],
           "error": null,
-          "via": "system",
-          "_fromPrevious": false
+          "via": "system"
         },
         "ports": [
           {
             "port": 80,
             "status": "ok",
-            "elapsedMs": 516,
+            "elapsedMs": 638,
             "error": null
           },
           {
             "port": 443,
             "status": "ok",
-            "elapsedMs": 15,
+            "elapsedMs": 4,
             "error": null
           }
         ],
+        "ssl": {
+          "status": "ok",
+          "daysLeft": 74,
+          "issuer": "Let's Encrypt",
+          "subject": "www.eheparts.com",
+          "validFrom": "Nov 24 06:57:55 2026 GMT",
+          "validTo": "Feb 22 06:57:54 2027 GMT",
+          "error": null,
+          "elapsedMs": 652
+        },
+        "http": {
+          "status": "ok",
+          "statusCode": 200,
+          "elapsedMs": 954,
+          "error": null,
+          "details": {
+            "server": "cloudflare",
+            "contentType": "text/html; charset=utf-8",
+            "location": null
+          },
+          "redirect": null
+        },
         "security": {
           "status": "warn",
           "issues": [
@@ -437,8 +434,7 @@
             "缺少 Permissions-Policy"
           ],
           "error": null,
-          "note": "缺少 Referrer-Policy, 缺少 Permissions-Policy",
-          "_fromPrevious": false
+          "note": "缺少 Referrer-Policy, 缺少 Permissions-Policy"
         },
         "pagespeed_mobile": {
           "status": "ok",
@@ -456,7 +452,8 @@
           },
           "error": null,
           "attempts": 1,
-          "elapsedMs": 50248
+          "elapsedMs": 50248,
+          "_fromPrevious": true
         },
         "pagespeed_desktop": {
           "status": "ok",
@@ -474,7 +471,8 @@
           },
           "error": null,
           "attempts": 1,
-          "elapsedMs": 30595
+          "elapsedMs": 30595,
+          "_fromPrevious": true
         },
         "cdn": {
           "status": "fail",
@@ -492,14 +490,16 @@
             }
           ],
           "error": "2 个资源加载失败",
-          "note": "https://code.tidio.co/oy2stcdjktgpxx901wvbztpn2qsswpo0.js?shop=eheparts.myshopify.com, https://www.eheparts.com/favicon.ico"
+          "note": "https://code.tidio.co/oy2stcdjktgpxx901wvbztpn2qsswpo0.js?shop=eheparts.myshopify.com, https://www.eheparts.com/favicon.ico",
+          "_fromPrevious": true
         },
         "mobileAdapt": {
           "status": "fail",
           "issues": [
             "139 个可点击元素过小 (<44px)"
           ],
-          "error": "139 个可点击元素过小 (<44px)"
+          "error": "139 个可点击元素过小 (<44px)",
+          "_fromPrevious": true
         }
       },
       "overall": "warn",
@@ -514,53 +514,50 @@
         "18667142620"
       ],
       "checks": {
-        "http": {
-          "status": "ok",
-          "statusCode": 200,
-          "elapsedMs": 768,
-          "error": null,
-          "details": {
-            "server": "cloudflare",
-            "contentType": "text/html; charset=utf-8",
-            "location": null
-          },
-          "redirect": null,
-          "_fromPrevious": false
-        },
-        "ssl": {
-          "status": "ok",
-          "daysLeft": 35,
-          "issuer": "Let's Encrypt",
-          "subject": "www.stopsolenoid.com",
-          "validFrom": "Oct 11 15:39:03 2026 GMT",
-          "validTo": "Jan  9 15:39:02 2027 GMT",
-          "error": null,
-          "elapsedMs": 503,
-          "_fromPrevious": false
-        },
         "dns": {
           "status": "ok",
           "addresses": [
             "23.227.38.74"
           ],
           "error": null,
-          "via": "system",
-          "_fromPrevious": false
+          "via": "system"
+        },
+        "ssl": {
+          "status": "ok",
+          "daysLeft": 31,
+          "issuer": "Let's Encrypt",
+          "subject": "www.stopsolenoid.com",
+          "validFrom": "Oct 11 15:39:03 2026 GMT",
+          "validTo": "Jan  9 15:39:02 2027 GMT",
+          "error": null,
+          "elapsedMs": 265
         },
         "ports": [
           {
             "port": 80,
             "status": "ok",
-            "elapsedMs": 492,
+            "elapsedMs": 251,
             "error": null
           },
           {
             "port": 443,
             "status": "ok",
-            "elapsedMs": 500,
+            "elapsedMs": 225,
             "error": null
           }
         ],
+        "http": {
+          "status": "ok",
+          "statusCode": 200,
+          "elapsedMs": 656,
+          "error": null,
+          "details": {
+            "server": "cloudflare",
+            "contentType": "text/html; charset=utf-8",
+            "location": null
+          },
+          "redirect": null
+        },
         "security": {
           "status": "warn",
           "issues": [
@@ -568,8 +565,7 @@
             "缺少 Permissions-Policy"
           ],
           "error": null,
-          "note": "缺少 Referrer-Policy, 缺少 Permissions-Policy",
-          "_fromPrevious": false
+          "note": "缺少 Referrer-Policy, 缺少 Permissions-Policy"
         },
         "pagespeed_mobile": {
           "status": "fail",
@@ -587,7 +583,8 @@
           },
           "error": "手机端评分 57，低于阈值 70",
           "attempts": 1,
-          "elapsedMs": 36631
+          "elapsedMs": 36631,
+          "_fromPrevious": true
         },
         "pagespeed_desktop": {
           "status": "fail",
@@ -605,12 +602,14 @@
           },
           "error": "电脑端评分 86，低于阈值 90",
           "attempts": 1,
-          "elapsedMs": 42720
+          "elapsedMs": 42720,
+          "_fromPrevious": true
         },
         "cdn": {
           "status": "ok",
           "failedResources": [],
-          "error": null
+          "error": null,
+          "_fromPrevious": true
         },
         "mobileAdapt": {
           "status": "fail",
@@ -618,7 +617,8 @@
             "11 处文字过小 (<12px)",
             "115 个可点击元素过小 (<44px)"
           ],
-          "error": "11 处文字过小 (<12px); 115 个可点击元素过小 (<44px)"
+          "error": "11 处文字过小 (<12px); 115 个可点击元素过小 (<44px)",
+          "_fromPrevious": true
         }
       },
       "overall": "warn",
@@ -633,53 +633,50 @@
         "17857578339"
       ],
       "checks": {
-        "http": {
-          "status": "ok",
-          "statusCode": 200,
-          "elapsedMs": 1547,
-          "error": null,
-          "details": {
-            "server": "nginx/1.24.0",
-            "contentType": "text/html; charset=UTF-8",
-            "location": null
-          },
-          "redirect": null,
-          "_fromPrevious": false
-        },
-        "ssl": {
-          "status": "ok",
-          "daysLeft": 42,
-          "issuer": "Let's Encrypt",
-          "subject": "hwlifts.com",
-          "validFrom": "Oct 19 02:12:46 2026 GMT",
-          "validTo": "Jan 17 02:12:45 2027 GMT",
-          "error": null,
-          "elapsedMs": 1110,
-          "_fromPrevious": false
-        },
         "dns": {
           "status": "ok",
           "addresses": [
             "47.88.49.112"
           ],
           "error": null,
-          "via": "system",
-          "_fromPrevious": false
+          "via": "system"
+        },
+        "ssl": {
+          "status": "ok",
+          "daysLeft": 38,
+          "issuer": "Let's Encrypt",
+          "subject": "hwlifts.com",
+          "validFrom": "Oct 19 02:12:46 2026 GMT",
+          "validTo": "Jan 17 02:12:45 2027 GMT",
+          "error": null,
+          "elapsedMs": 578
         },
         "ports": [
           {
             "port": 80,
             "status": "ok",
-            "elapsedMs": 1299,
+            "elapsedMs": 769,
             "error": null
           },
           {
             "port": 443,
             "status": "ok",
-            "elapsedMs": 304,
+            "elapsedMs": 303,
             "error": null
           }
         ],
+        "http": {
+          "status": "ok",
+          "statusCode": 200,
+          "elapsedMs": 971,
+          "error": null,
+          "details": {
+            "server": "nginx/1.24.0",
+            "contentType": "text/html; charset=UTF-8",
+            "location": null
+          },
+          "redirect": null
+        },
         "security": {
           "status": "warn",
           "issues": [
@@ -691,8 +688,7 @@
             "缺少 Permissions-Policy"
           ],
           "error": null,
-          "note": "缺少 HSTS, 缺少 CSP, 缺少 X-Frame-Options, 缺少 X-Content-Type-Options, 缺少 Referrer-Policy, 缺少 Permissions-Policy",
-          "_fromPrevious": false
+          "note": "缺少 HSTS, 缺少 CSP, 缺少 X-Frame-Options, 缺少 X-Content-Type-Options, 缺少 Referrer-Policy, 缺少 Permissions-Policy"
         },
         "pagespeed_mobile": {
           "status": "fail",
@@ -705,7 +701,8 @@
           "cruxData": null,
           "error": "手机端评分 42，低于阈值 70",
           "attempts": 1,
-          "elapsedMs": 22197
+          "elapsedMs": 22197,
+          "_fromPrevious": true
         },
         "pagespeed_desktop": {
           "status": "ok",
@@ -718,7 +715,8 @@
           "cruxData": null,
           "error": null,
           "attempts": 1,
-          "elapsedMs": 20847
+          "elapsedMs": 20847,
+          "_fromPrevious": true
         },
         "cdn": {
           "status": "fail",
@@ -730,14 +728,16 @@
             }
           ],
           "error": "1 个资源加载失败",
-          "note": "https://mc.yandex.com/sync_cookie_image_decide?cid=98214699&scid=30ef1d35-47e8-b5c5-13bd-77e70c4bcdef&token=11225.X2mVm38e0HMzsMMwkdox6Lms2_P0cJ-QXJ9DUpWGi4dZtTaq0mTMwI_rH79tKFJ1DL00SFEH96Ip-z7aBiN5JCas-GqCW5ZGAkEd7MH0bYw%2C.uZ1c0lWrZDufCUWX8caLFp9nUPM%2C"
+          "note": "https://mc.yandex.com/sync_cookie_image_decide?cid=98214699&scid=30ef1d35-47e8-b5c5-13bd-77e70c4bcdef&token=11225.X2mVm38e0HMzsMMwkdox6Lms2_P0cJ-QXJ9DUpWGi4dZtTaq0mTMwI_rH79tKFJ1DL00SFEH96Ip-z7aBiN5JCas-GqCW5ZGAkEd7MH0bYw%2C.uZ1c0lWrZDufCUWX8caLFp9nUPM%2C",
+          "_fromPrevious": true
         },
         "mobileAdapt": {
           "status": "fail",
           "issues": [
             "31 个可点击元素过小 (<44px)"
           ],
-          "error": "31 个可点击元素过小 (<44px)"
+          "error": "31 个可点击元素过小 (<44px)",
+          "_fromPrevious": true
         }
       },
       "overall": "warn",
@@ -752,53 +752,50 @@
         "18638569220"
       ],
       "checks": {
-        "http": {
-          "status": "ok",
-          "statusCode": 200,
-          "elapsedMs": 1008,
-          "error": null,
-          "details": {
-            "server": "nginx/1.24.0",
-            "contentType": "text/html;charset=utf-8",
-            "location": null
-          },
-          "redirect": null,
-          "_fromPrevious": false
-        },
-        "ssl": {
-          "status": "ok",
-          "daysLeft": 149,
-          "issuer": "DigiCert Inc",
-          "subject": "freepartsbook.com",
-          "validFrom": "Nov  3 00:00:00 2026 GMT",
-          "validTo": "May  3 23:59:59 2027 GMT",
-          "error": null,
-          "elapsedMs": 841,
-          "_fromPrevious": false
-        },
         "dns": {
           "status": "ok",
           "addresses": [
             "47.254.4.210"
           ],
           "error": null,
-          "via": "system",
-          "_fromPrevious": false
+          "via": "system"
         },
         "ports": [
           {
             "port": 80,
             "status": "ok",
-            "elapsedMs": 792,
+            "elapsedMs": 1036,
             "error": null
           },
           {
             "port": 443,
             "status": "ok",
-            "elapsedMs": 198,
+            "elapsedMs": 72,
             "error": null
           }
         ],
+        "ssl": {
+          "status": "ok",
+          "daysLeft": 145,
+          "issuer": "DigiCert Inc",
+          "subject": "freepartsbook.com",
+          "validFrom": "Nov  3 00:00:00 2026 GMT",
+          "validTo": "May  3 23:59:59 2027 GMT",
+          "error": null,
+          "elapsedMs": 1131
+        },
+        "http": {
+          "status": "ok",
+          "statusCode": 200,
+          "elapsedMs": 1264,
+          "error": null,
+          "details": {
+            "server": "nginx/1.24.0",
+            "contentType": "text/html;charset=utf-8",
+            "location": null
+          },
+          "redirect": null
+        },
         "security": {
           "status": "warn",
           "issues": [
@@ -810,8 +807,7 @@
             "缺少 Permissions-Policy"
           ],
           "error": null,
-          "note": "缺少 HSTS, 缺少 CSP, 缺少 X-Frame-Options, 缺少 X-Content-Type-Options, 缺少 Referrer-Policy, 缺少 Permissions-Policy",
-          "_fromPrevious": false
+          "note": "缺少 HSTS, 缺少 CSP, 缺少 X-Frame-Options, 缺少 X-Content-Type-Options, 缺少 Referrer-Policy, 缺少 Permissions-Policy"
         },
         "pagespeed_mobile": {
           "status": "fail",
@@ -824,7 +820,8 @@
           "cruxData": null,
           "error": "手机端评分 58，低于阈值 70",
           "attempts": 1,
-          "elapsedMs": 15232
+          "elapsedMs": 15232,
+          "_fromPrevious": true
         },
         "pagespeed_desktop": {
           "status": "ok",
@@ -837,7 +834,8 @@
           "cruxData": null,
           "error": null,
           "attempts": 1,
-          "elapsedMs": 11833
+          "elapsedMs": 11833,
+          "_fromPrevious": true
         },
         "cdn": {
           "status": "fail",
@@ -859,14 +857,16 @@
             }
           ],
           "error": "3 个资源加载失败",
-          "note": "https://freepartsbook.com/api/brand/all, https://freepartsbook.com/api/parts/sku/count, https://freepartsbook.com/api/online/user/detail"
+          "note": "https://freepartsbook.com/api/brand/all, https://freepartsbook.com/api/parts/sku/count, https://freepartsbook.com/api/online/user/detail",
+          "_fromPrevious": true
         },
         "mobileAdapt": {
           "status": "fail",
           "issues": [
             "8 个可点击元素过小 (<44px)"
           ],
-          "error": "8 个可点击元素过小 (<44px)"
+          "error": "8 个可点击元素过小 (<44px)",
+          "_fromPrevious": true
         }
       },
       "overall": "warn",
@@ -881,10 +881,42 @@
         "15236186966"
       ],
       "checks": {
+        "dns": {
+          "status": "ok",
+          "addresses": [
+            "23.227.38.74"
+          ],
+          "error": null,
+          "via": "system"
+        },
+        "ports": [
+          {
+            "port": 80,
+            "status": "ok",
+            "elapsedMs": 983,
+            "error": null
+          },
+          {
+            "port": 443,
+            "status": "ok",
+            "elapsedMs": 3,
+            "error": null
+          }
+        ],
+        "ssl": {
+          "status": "ok",
+          "daysLeft": 74,
+          "issuer": "Let's Encrypt",
+          "subject": "www.partwerks.com",
+          "validFrom": "Nov 23 20:30:59 2026 GMT",
+          "validTo": "Feb 21 20:30:58 2027 GMT",
+          "error": null,
+          "elapsedMs": 999
+        },
         "http": {
           "status": "ok",
           "statusCode": 200,
-          "elapsedMs": 432,
+          "elapsedMs": 1012,
           "error": null,
           "details": {
             "server": "cloudflare",
@@ -896,43 +928,8 @@
             "to": "https://partwerks.com/",
             "code": 301
           },
-          "note": "301 → https://partwerks.com/",
-          "_fromPrevious": false
+          "note": "301 → https://partwerks.com/"
         },
-        "ssl": {
-          "status": "ok",
-          "daysLeft": 78,
-          "issuer": "Let's Encrypt",
-          "subject": "www.partwerks.com",
-          "validFrom": "Nov 23 20:30:59 2026 GMT",
-          "validTo": "Feb 21 20:30:58 2027 GMT",
-          "error": null,
-          "elapsedMs": 683,
-          "_fromPrevious": false
-        },
-        "dns": {
-          "status": "ok",
-          "addresses": [
-            "23.227.38.74"
-          ],
-          "error": null,
-          "via": "system",
-          "_fromPrevious": false
-        },
-        "ports": [
-          {
-            "port": 80,
-            "status": "ok",
-            "elapsedMs": 670,
-            "error": null
-          },
-          {
-            "port": 443,
-            "status": "ok",
-            "elapsedMs": 6,
-            "error": null
-          }
-        ],
         "security": {
           "status": "warn",
           "issues": [
@@ -940,8 +937,7 @@
             "缺少 Permissions-Policy"
           ],
           "error": null,
-          "note": "缺少 Referrer-Policy, 缺少 Permissions-Policy",
-          "_fromPrevious": false
+          "note": "缺少 Referrer-Policy, 缺少 Permissions-Policy"
         },
         "pagespeed_mobile": {
           "status": "fail",
@@ -954,7 +950,8 @@
           "cruxData": null,
           "error": "手机端评分 62，低于阈值 70",
           "attempts": 1,
-          "elapsedMs": 16494
+          "elapsedMs": 16494,
+          "_fromPrevious": true
         },
         "pagespeed_desktop": {
           "status": "fail",
@@ -967,14 +964,8 @@
           "cruxData": null,
           "error": "电脑端评分 75，低于阈值 90",
           "attempts": 1,
-          "elapsedMs": 16881
-        },
-        "mobileAdapt": {
-          "status": "fail",
-          "issues": [
-            "98 个可点击元素过小 (<44px)"
-          ],
-          "error": "98 个可点击元素过小 (<44px)"
+          "elapsedMs": 16881,
+          "_fromPrevious": true
         },
         "cdn": {
           "status": "fail",
@@ -1003,7 +994,16 @@
             }
           ],
           "error": "4 个资源加载失败",
-          "note": "https://partwerks.com/cdn/shop/t/6/assets/callforprice_init.js?v=1022, https://partwerks.com/cdn/shop/t/6/assets/callforprice_init.js?v=1022, https://partwerks.com/cdn/shop/t/6/assets/callforprice.js?v=1022"
+          "note": "https://partwerks.com/cdn/shop/t/6/assets/callforprice_init.js?v=1022, https://partwerks.com/cdn/shop/t/6/assets/callforprice_init.js?v=1022, https://partwerks.com/cdn/shop/t/6/assets/callforprice.js?v=1022",
+          "_fromPrevious": true
+        },
+        "mobileAdapt": {
+          "status": "fail",
+          "issues": [
+            "98 个可点击元素过小 (<44px)"
+          ],
+          "error": "98 个可点击元素过小 (<44px)",
+          "_fromPrevious": true
         }
       },
       "overall": "warn",
