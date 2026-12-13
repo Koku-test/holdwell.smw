@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-13T15:11:34.439Z",
-  "updatedAtCN": "2026/12/13 23:11:34",
+  "updatedAt": "2026-12-13T15:31:23.248Z",
+  "updatedAtCN": "2026/12/13 23:31:23",
   "phase1At": "2026-12-09T13:53:10.653Z",
-  "phase2At": "2026-12-13T15:11:34.462Z",
+  "phase2At": "2026-12-13T15:31:23.542Z",
   "sites": [
     {
       "name": "品牌站",
@@ -73,11 +73,11 @@
         "pagespeed_mobile": {
           "status": "ok",
           "strategy": "mobile",
-          "score": 81,
-          "fcp": "1.8 s",
-          "lcp": "3.8 s",
-          "tbt": "20 ms",
-          "cls": "0.022",
+          "score": 80,
+          "fcp": "1.8��s",
+          "lcp": "4.1 s",
+          "tbt": "0 ms",
+          "cls": "0.024",
           "cruxData": {
             "overall": "AVERAGE",
             "fcpMs": 2506,
@@ -86,16 +86,16 @@
           },
           "error": null,
           "attempts": 1,
-          "elapsedMs": 21822
+          "elapsedMs": 16065
         },
         "pagespeed_desktop": {
           "status": "ok",
           "strategy": "desktop",
-          "score": 90,
+          "score": 92,
           "fcp": "0.4 s",
-          "lcp": "0.7 s",
+          "lcp": "0.8 s",
           "tbt": "0 ms",
-          "cls": "0.002",
+          "cls": "0.006",
           "cruxData": {
             "overall": "SLOW",
             "fcpMs": 3142,
@@ -104,7 +104,7 @@
           },
           "error": null,
           "attempts": 1,
-          "elapsedMs": 30805
+          "elapsedMs": 26116
         },
         "mobileAdapt": {
           "status": "fail",
@@ -193,30 +193,28 @@
           "_fromPrevious": false
         },
         "pagespeed_mobile": {
-          "status": "ok",
+          "status": "fail",
           "strategy": "mobile",
-          "score": 70,
-          "fcp": "3.3 s",
-          "lcp": "3.3 s",
-          "tbt": "10 ms",
-          "cls": "0.165",
+          "score": null,
+          "fcp": null,
+          "lcp": null,
+          "tbt": null,
+          "cls": null,
           "cruxData": null,
-          "error": null,
-          "attempts": 1,
-          "elapsedMs": 28379
+          "error": "API 错误: Lighthouse returned error: FAILED_DOCUMENT_REQUEST. Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Details: net::ERR_TIMED_OUT)",
+          "attempts": 1
         },
         "pagespeed_desktop": {
           "status": "fail",
           "strategy": "desktop",
-          "score": 56,
-          "fcp": "0.9 s",
-          "lcp": "2.5 s",
-          "tbt": "10 ms",
-          "cls": "0.419",
+          "score": null,
+          "fcp": null,
+          "lcp": null,
+          "tbt": null,
+          "cls": null,
           "cruxData": null,
-          "error": "电脑端评分 56，低于阈值 90",
-          "attempts": 1,
-          "elapsedMs": 29466
+          "error": "API 错误: Lighthouse returned error: FAILED_DOCUMENT_REQUEST. Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Details: net::ERR_TIMED_OUT)",
+          "attempts": 1
         },
         "mobileAdapt": {
           "status": "ok",
@@ -230,7 +228,7 @@
         }
       },
       "overall": "warn",
-      "overallFailCount": 1
+      "overallFailCount": 2
     },
     {
       "name": "品牌在线成交站",
@@ -301,10 +299,10 @@
         "pagespeed_mobile": {
           "status": "fail",
           "strategy": "mobile",
-          "score": 61,
+          "score": 63,
           "fcp": "1.2 s",
-          "lcp": "7.4 s",
-          "tbt": "450 ms",
+          "lcp": "4.5 s",
+          "tbt": "740 ms",
           "cls": "0",
           "cruxData": {
             "overall": "SLOW",
@@ -312,27 +310,27 @@
             "lcpMs": 3168,
             "cls": 0
           },
-          "error": "手机端评分 61，低于阈值 70",
+          "error": "手机端评分 63，低于阈值 70",
           "attempts": 1,
-          "elapsedMs": 23780
+          "elapsedMs": 23098
         },
         "pagespeed_desktop": {
           "status": "fail",
           "strategy": "desktop",
-          "score": 63,
-          "fcp": "0.3 s",
-          "lcp": "1.7 s",
-          "tbt": "470 ms",
-          "cls": "0.026",
+          "score": 72,
+          "fcp": "0.4 s",
+          "lcp": "1.4 s",
+          "tbt": "420 ms",
+          "cls": "0",
           "cruxData": {
             "overall": "AVERAGE",
             "fcpMs": 2396,
             "lcpMs": 2483,
             "cls": 3
           },
-          "error": "电脑端评分 63，低于阈值 90",
+          "error": "电脑端评分 72，低于阈值 90",
           "attempts": 1,
-          "elapsedMs": 39572
+          "elapsedMs": 27377
         },
         "cdn": {
           "status": "fail",
@@ -366,9 +364,9 @@
         "mobileAdapt": {
           "status": "fail",
           "issues": [
-            "142 个可点击元素过小 (<44px)"
+            "141 个可点击元素过小 (<44px)"
           ],
-          "error": "142 个可点击元素过小 (<44px)"
+          "error": "141 个可点击元素过小 (<44px)"
         }
       },
       "overall": "warn",
@@ -444,7 +442,7 @@
           "status": "ok",
           "strategy": "mobile",
           "score": 95,
-          "fcp": "2.0 s",
+          "fcp": "1.1 s",
           "lcp": "2.6 s",
           "tbt": "0 ms",
           "cls": "0.002",
@@ -456,15 +454,15 @@
           },
           "error": null,
           "attempts": 1,
-          "elapsedMs": 50371
+          "elapsedMs": 34094
         },
         "pagespeed_desktop": {
           "status": "ok",
           "strategy": "desktop",
-          "score": 99,
+          "score": 93,
           "fcp": "0.3 s",
-          "lcp": "0.7 s",
-          "tbt": "10 ms",
+          "lcp": "0.6 s",
+          "tbt": "0 ms",
           "cls": "0.001",
           "cruxData": {
             "overall": "AVERAGE",
@@ -474,7 +472,7 @@
           },
           "error": null,
           "attempts": 1,
-          "elapsedMs": 38451
+          "elapsedMs": 45976
         },
         "cdn": {
           "status": "fail",
@@ -574,10 +572,10 @@
         "pagespeed_mobile": {
           "status": "ok",
           "strategy": "mobile",
-          "score": 87,
+          "score": 91,
           "fcp": "1.2 s",
-          "lcp": "2.4 s",
-          "tbt": "260 ms",
+          "lcp": "2.3 s",
+          "tbt": "170 ms",
           "cls": "0.065",
           "cruxData": {
             "overall": "AVERAGE",
@@ -587,25 +585,19 @@
           },
           "error": null,
           "attempts": 1,
-          "elapsedMs": 37026
+          "elapsedMs": 35428
         },
         "pagespeed_desktop": {
-          "status": "ok",
+          "status": "fail",
           "strategy": "desktop",
-          "score": 95,
-          "fcp": "0.3 s",
-          "lcp": "0.5 s",
-          "tbt": "140 ms",
-          "cls": "0.005",
-          "cruxData": {
-            "overall": "FAST",
-            "fcpMs": 1114,
-            "lcpMs": 2161,
-            "cls": 4
-          },
-          "error": null,
-          "attempts": 1,
-          "elapsedMs": 30598
+          "score": null,
+          "fcp": null,
+          "lcp": null,
+          "tbt": null,
+          "cls": null,
+          "cruxData": null,
+          "error": "API 错误: Lighthouse returned error: FAILED_DOCUMENT_REQUEST. Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Details: net::ERR_CONNECTION_FAILED)",
+          "attempts": 1
         },
         "cdn": {
           "status": "ok",
@@ -622,7 +614,7 @@
         }
       },
       "overall": "warn",
-      "overallFailCount": 1
+      "overallFailCount": 2
     },
     {
       "name": "高空车整机站",
@@ -697,40 +689,40 @@
         "pagespeed_mobile": {
           "status": "fail",
           "strategy": "mobile",
-          "score": 67,
+          "score": 61,
           "fcp": "2.1 s",
-          "lcp": "5.0 s",
-          "tbt": "240 ms",
-          "cls": "0.125",
+          "lcp": "6.5 s",
+          "tbt": "170 ms",
+          "cls": "0.147",
           "cruxData": null,
-          "error": "手机端评分 67，低于阈值 70",
+          "error": "手机端评分 61，低于阈值 70",
           "attempts": 1,
-          "elapsedMs": 17272
+          "elapsedMs": 16380
         },
         "pagespeed_desktop": {
           "status": "fail",
           "strategy": "desktop",
-          "score": 73,
+          "score": 79,
           "fcp": "0.5 s",
-          "lcp": "1.0 s",
-          "tbt": "520 ms",
-          "cls": "0.008",
+          "lcp": "1.1 s",
+          "tbt": "400 ms",
+          "cls": "0.004",
           "cruxData": null,
-          "error": "电脑端评分 73，低于阈值 90",
+          "error": "电脑端评分 79，低于阈值 90",
           "attempts": 1,
-          "elapsedMs": 25174
+          "elapsedMs": 23288
         },
         "cdn": {
           "status": "fail",
           "failedResources": [
             {
-              "url": "https://mc.yandex.com/sync_cookie_image_decide?cid=98214699&scid=cce40be6-841b-c907-b63e-e95bd738a611&token=11232.l70wBNdNWY-dpP_kLNSKvkV_4NG0cfiFseMXIXP3Bo1lPLUM93fYDj8u99E-1_LWEGkl927clbbquFZn7d091Tu07z0sfb9E8ETUaJ3Lv1k%2C.XeaPNVLcPjrBqA5Ig1Wqf3aiEr0%2C",
+              "url": "https://mc.yandex.com/sync_cookie_image_decide?cid=98822021&scid=95aa2bff-5671-6e41-05c6-6d11ff8814a9&token=11232.i0gGFahGcLW2WBPwwtSMrOLaOmjKauf-2esAmCTdAW0kRqJLU-uo2c50I8CuDfX0rgOnjbljfoBMncdIueYuO3XKTD_6e8qbHNe8NmhC-OQ%2C.2Y3ks077rOQ4TsYPHJe0hN23duw%2C",
               "status": 400,
               "type": "image"
             }
           ],
           "error": "1 个资源加载失败",
-          "note": "https://mc.yandex.com/sync_cookie_image_decide?cid=98214699&scid=cce40be6-841b-c907-b63e-e95bd738a611&token=11232.l70wBNdNWY-dpP_kLNSKvkV_4NG0cfiFseMXIXP3Bo1lPLUM93fYDj8u99E-1_LWEGkl927clbbquFZn7d091Tu07z0sfb9E8ETUaJ3Lv1k%2C.XeaPNVLcPjrBqA5Ig1Wqf3aiEr0%2C"
+          "note": "https://mc.yandex.com/sync_cookie_image_decide?cid=98822021&scid=95aa2bff-5671-6e41-05c6-6d11ff8814a9&token=11232.i0gGFahGcLW2WBPwwtSMrOLaOmjKauf-2esAmCTdAW0kRqJLU-uo2c50I8CuDfX0rgOnjbljfoBMncdIueYuO3XKTD_6e8qbHNe8NmhC-OQ%2C.2Y3ks077rOQ4TsYPHJe0hN23duw%2C"
         },
         "mobileAdapt": {
           "status": "fail",
@@ -816,39 +808,39 @@
         "pagespeed_mobile": {
           "status": "fail",
           "strategy": "mobile",
-          "score": 64,
+          "score": 69,
           "fcp": "1.4 s",
-          "lcp": "5.2 s",
-          "tbt": "180 ms",
+          "lcp": "4.6 s",
+          "tbt": "30 ms",
           "cls": "0.234",
           "cruxData": null,
-          "error": "手机端评分 64，低于阈值 70",
+          "error": "手机端评分 69，低于阈值 70",
           "attempts": 1,
-          "elapsedMs": 16226
+          "elapsedMs": 14963
         },
         "pagespeed_desktop": {
           "status": "ok",
           "strategy": "desktop",
-          "score": 92,
+          "score": 96,
           "fcp": "0.4 s",
-          "lcp": "0.9 s",
-          "tbt": "40 ms",
-          "cls": "0.009",
+          "lcp": "1.0 s",
+          "tbt": "50 ms",
+          "cls": "0.01",
           "cruxData": null,
           "error": null,
           "attempts": 1,
-          "elapsedMs": 15825
+          "elapsedMs": 15068
         },
         "cdn": {
           "status": "fail",
           "failedResources": [
             {
-              "url": "https://freepartsbook.com/api/parts/sku/count",
+              "url": "https://freepartsbook.com/api/brand/all",
               "status": 502,
               "type": "xhr"
             },
             {
-              "url": "https://freepartsbook.com/api/brand/all",
+              "url": "https://freepartsbook.com/api/parts/sku/count",
               "status": 502,
               "type": "xhr"
             },
@@ -859,7 +851,7 @@
             }
           ],
           "error": "3 个资源加载失败",
-          "note": "https://freepartsbook.com/api/parts/sku/count, https://freepartsbook.com/api/brand/all, https://freepartsbook.com/api/online/user/detail"
+          "note": "https://freepartsbook.com/api/brand/all, https://freepartsbook.com/api/parts/sku/count, https://freepartsbook.com/api/online/user/detail"
         },
         "mobileAdapt": {
           "status": "fail",
@@ -946,28 +938,35 @@
         "pagespeed_mobile": {
           "status": "fail",
           "strategy": "mobile",
-          "score": 52,
+          "score": 58,
           "fcp": "1.8 s",
-          "lcp": "7.9 s",
-          "tbt": "500 ms",
+          "lcp": "6.8 s",
+          "tbt": "340 ms",
           "cls": "0",
           "cruxData": null,
-          "error": "手机端评分 52，低于阈值 70",
+          "error": "手机端评分 58，低于阈值 70",
           "attempts": 1,
-          "elapsedMs": 31343
+          "elapsedMs": 25088
         },
         "pagespeed_desktop": {
           "status": "fail",
           "strategy": "desktop",
-          "score": 88,
+          "score": 83,
           "fcp": "0.5 s",
-          "lcp": "1.6 s",
-          "tbt": "140 ms",
-          "cls": "0.054",
+          "lcp": "1.7 s",
+          "tbt": "120 ms",
+          "cls": "0",
           "cruxData": null,
-          "error": "电脑端评分 88，低于阈值 90",
+          "error": "电脑端评分 83，低于阈值 90",
           "attempts": 1,
-          "elapsedMs": 17534
+          "elapsedMs": 20871
+        },
+        "mobileAdapt": {
+          "status": "fail",
+          "issues": [
+            "98 个可点击元素过小 (<44px)"
+          ],
+          "error": "98 个可点击元素过小 (<44px)"
         },
         "cdn": {
           "status": "fail",
@@ -997,13 +996,6 @@
           ],
           "error": "4 个资源加载失败",
           "note": "https://partwerks.com/cdn/shop/t/6/assets/callforprice_init.js?v=1022, https://partwerks.com/cdn/shop/t/6/assets/callforprice_init.js?v=1022, https://partwerks.com/cdn/shop/t/6/assets/callforprice.js?v=1022"
-        },
-        "mobileAdapt": {
-          "status": "fail",
-          "issues": [
-            "98 个可点击元素过小 (<44px)"
-          ],
-          "error": "98 个可点击元素过小 (<44px)"
         }
       },
       "overall": "warn",
