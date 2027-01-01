@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-29T08:55:17.001Z",
-  "updatedAtCN": "2026/12/29 16:55:17",
-  "phase1At": "2026-12-29T08:55:17.209Z",
+  "updatedAt": "2027-01-01T08:59:38.757Z",
+  "updatedAtCN": "2027/1/1 16:59:38",
+  "phase1At": "2027-01-01T08:59:38.928Z",
   "phase2At": "2026-12-27T08:11:47.309Z",
   "sites": [
     {
@@ -16,39 +16,39 @@
         "dns": {
           "status": "ok",
           "addresses": [
-            "47.246.20.138"
+            "155.102.176.70"
           ],
           "error": null,
           "via": "system"
         },
         "ssl": {
           "status": "ok",
-          "daysLeft": 40,
+          "daysLeft": 37,
           "issuer": "WoTrus CA Limited",
           "subject": "www.holdwell.net",
           "validFrom": "Jan  7 00:00:00 2026 GMT",
           "validTo": "Feb  7 23:59:59 2027 GMT",
           "error": null,
-          "elapsedMs": 453
+          "elapsedMs": 291
         },
         "ports": [
           {
             "port": 80,
             "status": "ok",
-            "elapsedMs": 539,
+            "elapsedMs": 282,
             "error": null
           },
           {
             "port": 443,
             "status": "ok",
-            "elapsedMs": 170,
+            "elapsedMs": 250,
             "error": null
           }
         ],
         "http": {
           "status": "ok",
           "statusCode": 200,
-          "elapsedMs": 828,
+          "elapsedMs": 696,
           "error": null,
           "details": {
             "server": "Tengine",
@@ -138,34 +138,34 @@
           "error": null,
           "via": "system"
         },
-        "ssl": {
-          "status": "ok",
-          "daysLeft": 106,
-          "issuer": "SSL Corporation",
-          "subject": "*.holdwellgroup.com",
-          "validFrom": "Sep 28 09:34:19 2026 GMT",
-          "validTo": "Apr 14 09:40:45 2027 GMT",
-          "error": null,
-          "elapsedMs": 986
-        },
         "ports": [
           {
             "port": 80,
             "status": "ok",
-            "elapsedMs": 780,
+            "elapsedMs": 748,
             "error": null
           },
           {
             "port": 443,
             "status": "ok",
-            "elapsedMs": 278,
+            "elapsedMs": 224,
             "error": null
           }
         ],
+        "ssl": {
+          "status": "ok",
+          "daysLeft": 103,
+          "issuer": "SSL Corporation",
+          "subject": "*.holdwellgroup.com",
+          "validFrom": "Sep 28 09:34:19 2026 GMT",
+          "validTo": "Apr 14 09:40:45 2027 GMT",
+          "error": null,
+          "elapsedMs": 1908
+        },
         "http": {
           "status": "ok",
           "statusCode": 200,
-          "elapsedMs": 1140,
+          "elapsedMs": 1262,
           "error": null,
           "details": {
             "server": null,
@@ -245,34 +245,34 @@
           "error": null,
           "via": "system"
         },
-        "ssl": {
-          "status": "ok",
-          "daysLeft": 57,
-          "issuer": "Let's Encrypt",
-          "subject": "www.holdwellparts.com",
-          "validFrom": "Nov 26 13:13:30 2026 GMT",
-          "validTo": "Feb 24 13:13:29 2027 GMT",
-          "error": null,
-          "elapsedMs": 272
-        },
         "ports": [
           {
             "port": 80,
             "status": "ok",
-            "elapsedMs": 259,
+            "elapsedMs": 337,
             "error": null
           },
           {
             "port": 443,
             "status": "ok",
-            "elapsedMs": 13,
+            "elapsedMs": 3,
             "error": null
           }
         ],
+        "ssl": {
+          "status": "ok",
+          "daysLeft": 54,
+          "issuer": "Let's Encrypt",
+          "subject": "www.holdwellparts.com",
+          "validFrom": "Nov 26 13:13:30 2026 GMT",
+          "validTo": "Feb 24 13:13:29 2027 GMT",
+          "error": null,
+          "elapsedMs": 345
+        },
         "http": {
           "status": "ok",
           "statusCode": 200,
-          "elapsedMs": 464,
+          "elapsedMs": 485,
           "error": null,
           "details": {
             "server": "cloudflare",
@@ -391,30 +391,30 @@
           {
             "port": 80,
             "status": "ok",
-            "elapsedMs": 256,
+            "elapsedMs": 337,
             "error": null
           },
           {
             "port": 443,
             "status": "ok",
-            "elapsedMs": 15,
+            "elapsedMs": 4,
             "error": null
           }
         ],
         "ssl": {
           "status": "ok",
-          "daysLeft": 54,
+          "daysLeft": 51,
           "issuer": "Let's Encrypt",
           "subject": "www.eheparts.com",
           "validFrom": "Nov 24 06:57:55 2026 GMT",
           "validTo": "Feb 22 06:57:54 2027 GMT",
           "error": null,
-          "elapsedMs": 275
+          "elapsedMs": 349
         },
         "http": {
           "status": "ok",
           "statusCode": 200,
-          "elapsedMs": 966,
+          "elapsedMs": 488,
           "error": null,
           "details": {
             "server": "cloudflare",
@@ -520,32 +520,32 @@
         },
         "ssl": {
           "status": "ok",
-          "daysLeft": 26,
+          "daysLeft": 23,
           "issuer": "Let's Encrypt",
           "subject": "unknown",
           "validFrom": "Dec 10 22:14:32 2026 GMT",
           "validTo": "Jan 24 22:14:31 2027 GMT",
           "error": null,
-          "elapsedMs": 235
+          "elapsedMs": 302
         },
         "ports": [
           {
             "port": 80,
             "status": "ok",
-            "elapsedMs": 221,
+            "elapsedMs": 293,
             "error": null
           },
           {
             "port": 443,
             "status": "ok",
-            "elapsedMs": 197,
+            "elapsedMs": 211,
             "error": null
           }
         ],
         "http": {
           "status": "ok",
           "statusCode": 200,
-          "elapsedMs": 474,
+          "elapsedMs": 526,
           "error": null,
           "details": {
             "server": "cloudflare",
@@ -637,34 +637,34 @@
           "error": null,
           "via": "system"
         },
-        "ssl": {
-          "status": "ok",
-          "daysLeft": 18,
-          "issuer": "Let's Encrypt",
-          "subject": "hwlifts.com",
-          "validFrom": "Oct 19 02:12:46 2026 GMT",
-          "validTo": "Jan 17 02:12:45 2027 GMT",
-          "error": null,
-          "elapsedMs": 469
-        },
         "ports": [
           {
             "port": 80,
             "status": "ok",
-            "elapsedMs": 691,
+            "elapsedMs": 564,
             "error": null
           },
           {
             "port": 443,
             "status": "ok",
-            "elapsedMs": 59,
+            "elapsedMs": 70,
             "error": null
           }
         ],
+        "ssl": {
+          "status": "ok",
+          "daysLeft": 15,
+          "issuer": "Let's Encrypt",
+          "subject": "hwlifts.com",
+          "validFrom": "Oct 19 02:12:46 2026 GMT",
+          "validTo": "Jan 17 02:12:45 2027 GMT",
+          "error": null,
+          "elapsedMs": 641
+        },
         "http": {
           "status": "ok",
           "statusCode": 200,
-          "elapsedMs": 987,
+          "elapsedMs": 1188,
           "error": null,
           "details": {
             "server": "nginx/1.24.0",
@@ -748,34 +748,34 @@
           "error": null,
           "via": "system"
         },
-        "ssl": {
-          "status": "ok",
-          "daysLeft": 125,
-          "issuer": "DigiCert Inc",
-          "subject": "freepartsbook.com",
-          "validFrom": "Nov  3 00:00:00 2026 GMT",
-          "validTo": "May  3 23:59:59 2027 GMT",
-          "error": null,
-          "elapsedMs": 521
-        },
         "ports": [
           {
             "port": 80,
             "status": "ok",
-            "elapsedMs": 499,
+            "elapsedMs": 403,
             "error": null
           },
           {
             "port": 443,
             "status": "ok",
-            "elapsedMs": 123,
+            "elapsedMs": 63,
             "error": null
           }
         ],
+        "ssl": {
+          "status": "ok",
+          "daysLeft": 122,
+          "issuer": "DigiCert Inc",
+          "subject": "freepartsbook.com",
+          "validFrom": "Nov  3 00:00:00 2026 GMT",
+          "validTo": "May  3 23:59:59 2027 GMT",
+          "error": null,
+          "elapsedMs": 529
+        },
         "http": {
           "status": "ok",
           "statusCode": 200,
-          "elapsedMs": 612,
+          "elapsedMs": 718,
           "error": null,
           "details": {
             "server": "nginx/1.24.0",
@@ -881,30 +881,30 @@
           {
             "port": 80,
             "status": "ok",
-            "elapsedMs": 426,
+            "elapsedMs": 342,
             "error": null
           },
           {
             "port": 443,
             "status": "ok",
-            "elapsedMs": 13,
+            "elapsedMs": 3,
             "error": null
           }
         ],
         "ssl": {
           "status": "ok",
-          "daysLeft": 54,
+          "daysLeft": 51,
           "issuer": "Let's Encrypt",
           "subject": "www.partwerks.com",
           "validFrom": "Nov 23 20:30:59 2026 GMT",
           "validTo": "Feb 21 20:30:58 2027 GMT",
           "error": null,
-          "elapsedMs": 445
+          "elapsedMs": 351
         },
         "http": {
           "status": "ok",
           "statusCode": 200,
-          "elapsedMs": 423,
+          "elapsedMs": 375,
           "error": null,
           "details": {
             "server": "cloudflare",
